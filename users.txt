@@ -1,3 +1,0 @@
-# username\trole\tsalt_base64\tpassword_hash_base64
-admin	ADMIN	QWRtaW5TYWx0MTIzNDU2Nw==	onhHHDpzESsGU4x34tAcd2fwbbJ2AzlV7N2GEIGC7p0=
-student1	STUDENT	U3R1ZGVudFNhbHQxMjM0NQ==	JqnjUIBNs18ZJ9NREKcqu5Eh+IUCmR+0YUVN5pmx2sg=

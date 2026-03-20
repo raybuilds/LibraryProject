@@ -74,6 +74,8 @@ java -Dlibrary.repo.type=file -cp target\classes com.library.ui.LibraryUI
 ## Authentication Data
 
 - Users are loaded from `users.txt`.
+- A safe template is included as `users.sample.txt`.
+- For local setup, copy `users.sample.txt` to `users.txt` and replace the placeholder values.
 - Format:
 ```text
 username<TAB>role<TAB>salt_base64<TAB>password_hash_base64

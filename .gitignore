@@ -11,6 +11,7 @@ audit.log
 library.db
 books.sqlite-export.txt
 books.txt.bak-*
+users.txt
 users.txt.tmp
 books.txt.tmp
 
