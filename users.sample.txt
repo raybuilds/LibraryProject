@@ -1,0 +1,5 @@
+# username\trole\tsalt_base64\tpassword_hash_base64
+# Copy this file to users.txt and replace the placeholder values with real output
+# from scripts\tool-password.cmd <password> or UserPasswordTool.
+admin	ADMIN	REPLACE_WITH_BASE64_SALT	REPLACE_WITH_BASE64_PASSWORD_HASH
+student1	STUDENT	REPLACE_WITH_BASE64_SALT	REPLACE_WITH_BASE64_PASSWORD_HASH
