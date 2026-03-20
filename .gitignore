@@ -1,0 +1,25 @@
+# Build outputs
+target/
+dist/
+
+# Local tooling cache
+.tools/
+.m2/
+
+# Runtime/generated data
+audit.log
+library.db
+books.sqlite-export.txt
+books.txt.bak-*
+users.txt.tmp
+books.txt.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# VS Code local state (keep launch settings)
+.vscode/*
+!.vscode/launch.json

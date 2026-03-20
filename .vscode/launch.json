@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Library UI (SQLite Default)",
+      "request": "launch",
+      "mainClass": "com.library.ui.LibraryUI",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Library UI (File Mode)",
+      "request": "launch",
+      "mainClass": "com.library.ui.LibraryUI",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "vmArgs": "-Dlibrary.repo.type=file"
+    },
+    {
+      "type": "java",
+      "name": "User Password Tool",
+      "request": "launch",
+      "mainClass": "com.library.tools.UserPasswordTool",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
